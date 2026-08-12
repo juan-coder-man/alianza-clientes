@@ -1,0 +1,55 @@
+<div class="container">
+    <div class="container-buttons">
+        <button class="button" (click)="openModalCrear()">
+            <i class="fa-sharp fa-solid fa-plus"></i>
+            <p>New</p>
+        </button>
+        <button class="button" (click)="exportCsv()">
+            <i class="fa-solid fa-download"></i>
+            <p>Export</p>
+        </button>
+    </div>
+    <div class="search">
+        <input #sharedKeyInput type="text" placeholder="Enter shared key"
+            (keydown.enter)="searchClientsBySharedKey(sharedKeyInput.value)" maxlength="15">
+        <button type="submit" (click)="searchClientsBySharedKey(sharedKeyInput.value)">Search</button>
+        <button class="button" (click)="openModalAdvanceSearch()" *ngIf="!showModalAdvanceSearch">Advanced
+            Search</button>
+    </div>
+    <app-modal-client *ngIf="showModalAdvanceSearch" (showModalChange)="closeModalAdvanceSearch($event)" title="Advanced Search"
+        [onDisplay]="false"></app-modal-client>
+    <p class="title">Clients</p>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Shared Key</th>
+                <th>Business ID</th>
+                <th>E-mail</th>
+                <th>Phone</th>
+                <th>Data Added</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let cliente of clientes">
+                <td>{{ cliente.sharedKey }}</td>
+                <td>{{ cliente.businessId }}</td>
+                <td>{{ cliente.email }}</td>
+                <td>{{ cliente.phone }}</td>
+                <td>{{ cliente.dateAdded }}</td>
+                <td>
+                    <button class="button-action-edit" (click)="openModalEditar(cliente.id!)"><i
+                            class="fas fa-pencil-alt"></i></button>
+                    <button class="button-action-delete" (click)="deleteClient(cliente)"><i
+                            class="fas fa-trash"></i></button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<app-modal-client *ngIf="showModalCrear" (showModalChange)="closeModalCrear($event)" title="Create New Client"
+    [onDisplay]="true"></app-modal-client>
+
+<app-modal-client *ngIf="showModalEditar" (showModalChange)="closeModalEditar($event)" title="Editar Client"
+    [onDisplay]="true" [idToUpdate]="idToUpdate"></app-modal-client>

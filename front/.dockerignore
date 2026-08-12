@@ -1,0 +1,9 @@
+.git
+.gitattributes
+.gitignore
+.angular
+.vscode
+deliverable
+dist
+node_modules
+*.md

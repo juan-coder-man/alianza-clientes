@@ -1,0 +1,46 @@
+<div class="container" [ngClass]="{'modal-container': onDisplay}">
+    <p>{{title}}</p>
+    <hr>
+    <form [formGroup]="miFormulario">
+        <div class="form-group">
+            <div class="input-label">
+                <label for="sharedKey">Shared Key:</label>
+                <input type="text" id="sharedKey" formControlName="sharedKey" class="form-control" maxlength="15">
+            </div>
+            <span *ngIf="onDisplay">Este campo es requerido</span>
+        </div>
+        <div class="form-group">
+            <div class="input-label">
+                <label for="businessId">Business ID:</label>
+                <input type="text" id="businessId" formControlName="businessId" class="form-control" maxlength="25">
+            </div>
+            <span *ngIf="onDisplay">Este campo es requerido</span>
+        </div>
+        <div class="form-group">
+            <div class="input-label">
+                <label for="email">Email:</label>
+                <input type="email" id="email" formControlName="email" class="form-control" maxlength="35">
+            </div>
+            <span *ngIf="onDisplay">Este campo es requerido</span>
+        </div>
+        <div class="form-group">
+            <div class="input-label">
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" formControlName="phone" class="form-control" minlength="7" maxlength="10">
+            </div>
+            <span *ngIf="onDisplay">Este campo es requerido</span>
+        </div>
+        <div class="form-group">
+            <div class="input-label">
+                <label for="dateAdded">Date Added:</label>
+                <input type="date" id="dateAdded" formControlName="dateAdded" class="form-control">
+            </div>
+            <span *ngIf="onDisplay">Este campo es requerido</span>
+        </div>
+        <div class="container-btn">
+            <button (click)="closeModal()">Cerrar</button>
+            <button type="submit" class="submit" (click)="onSubmit()">Ok</button>
+        </div>
+    </form>
+</div>
+<div *ngIf="onDisplay" class="overlay"></div>

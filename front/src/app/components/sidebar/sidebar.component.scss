@@ -1,0 +1,66 @@
+.navBar {
+  width: 100%;
+  overflow: hidden;
+}
+
+.contenedor-link-logo {
+  width: 100%;
+}
+
+.link-logo {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.logo {
+  width: 100%;
+  padding: 0 5%;
+  margin: 15% auto;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 40%;
+  margin: 0;
+}
+
+li {
+  margin: 10px;
+  min-width: 105px;
+  overflow: hidden;
+}
+
+.link {
+  text-align: left;
+  color: rgb(97, 97, 97);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.active {
+  color: rgba(213, 214, 94);
+}
+
+.link:hover {
+  text-shadow: 0 0 2px rgba(0, 0, 0, 0.3);
+  transition: text-shadow 0.3s ease-out;
+}
+
+@media (max-width: 767px) {
+  .navBar {
+    background-color: rgb(243, 243, 243);
+  }
+  .logo {
+    width: 25%;
+    padding: 0;
+    margin: 2%;
+  }
+  ul {
+    list-style-type: none;
+    padding-left: 10%;
+    margin: 0;
+  }
+  li {
+    min-width: 200px;
+  }
+}

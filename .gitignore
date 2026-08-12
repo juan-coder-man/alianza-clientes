@@ -1,0 +1,33 @@
+.env
+.idea/
+.vscode/
+*.log
+Thumbs.db
+.DS_Store
+
+# Backend
+back/target/
+back/.apt_generated
+back/.classpath
+back/.factorypath
+back/.project
+back/.settings
+back/.springBeans
+back/.sts4-cache
+back/*.iws
+back/*.iml
+back/*.ipr
+back/*.class
+back/hs_err_pid*
+back/replay_pid*
+
+# Frontend
+front/dist/
+front/tmp/
+front/out-tsc/
+front/bazel-out/
+front/node_modules/
+front/.angular/cache
+front/.sass-cache/
+front/coverage/
+front/typings/

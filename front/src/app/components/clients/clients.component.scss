@@ -1,0 +1,113 @@
+.container {
+  padding: 0;
+  padding-top: 100px;
+  padding-left: 50px;
+  margin: 0;
+}
+
+.container-buttons {
+  display: flex;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  background-color: rgb(37, 150, 190);
+  border-radius: 5px;
+  border: none;
+  padding: 10px 20px;
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.button i {
+  color: #555555;
+  margin-right: 10px;
+}
+
+.button p {
+  margin: 0;
+}
+
+.button:hover {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.title {
+  margin: 34px 0 12px 0;
+  color: rgb(37, 150, 190);
+  font-weight: bold;
+  font-size: 24px;
+}
+
+table {
+  max-width: 900px;
+  min-width: 670px;
+  border-collapse: collapse;
+  border: 1px solid black;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  margin-bottom: 50px;
+}
+
+th,
+td,
+tr {
+  border: 1px solid black;
+  text-align: center;
+}
+
+th {
+  background-color: rgb(215, 233, 240);
+  color: #333;
+}
+
+tr:hover {
+  background-color: rgb(221, 245, 255);
+}
+
+.button-action-edit:hover {
+  background-color: green;
+  transition: background-color 0.1s ease-in-out;
+}
+
+.button-action-delete:hover {
+  background-color: red;
+  transition: background-color 0.1s ease-in-out;
+}
+
+.search {
+  display: flex;
+  margin: 20px 0;
+}
+
+.search input[type="text"] {
+  padding: 10px;
+  width: 200px;
+  border: 1px solid gray;
+  border-radius: 20px 0 0 20px;
+}
+
+.search button[type="submit"] {
+  padding: 10px;
+  background-color: gray;
+  color: white;
+  border: 1px solid gray;
+  border-radius: 0 20px 20px 0;
+  cursor: pointer;
+  margin-right: 50px;
+}
+
+.search button[type="submit"]:hover {
+  background-color: rgb(145, 145, 145);
+  transition: background-color 0.3s ease-in-out;
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding-top: 20px;
+    padding-left: 20px;
+  }
+}

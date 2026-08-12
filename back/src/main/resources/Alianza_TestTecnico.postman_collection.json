@@ -1,0 +1,203 @@
+{
+	"info": {
+		"_postman_id": "b678a6e1-6caf-46d9-8157-0ba22f363f7b",
+		"name": "Alianza_TestTecnico",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "19011004"
+	},
+	"item": [
+		{
+			"name": "Get All Clientes",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/api/clientes/all",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"clientes",
+						"all"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Cliente By Id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/api/clientes/find-by-id/43",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"clientes",
+						"find-by-id",
+						"43"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Cliente By SharedKey",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/api/clientes/find-by-sharedkey",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"clientes",
+						"find-by-sharedkey"
+					],
+					"query": [
+						{
+							"key": "sharedKey",
+							"value": "mfonseca",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Advanced Query",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/api/clientes/advanced-query?sharedKey=mfonseca&dateAdded=2019-05-20",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"clientes",
+						"advanced-query"
+					],
+					"query": [
+						{
+							"key": "sharedKey",
+							"value": "mfonseca"
+						},
+						{
+							"key": "businessId",
+							"value": "Mauricio Fonseca",
+							"disabled": true
+						},
+						{
+							"key": "email",
+							"value": "mfonseca@gmail.com",
+							"disabled": true
+						},
+						{
+							"key": "phone",
+							"value": "3219876544",
+							"disabled": true
+						},
+						{
+							"key": "dateAdded",
+							"value": "2019-05-20"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Cliente",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"sharedKey\": \"jcastro\",\r\n    \"businessId\": \"Jhoan Castro\",\r\n    \"email\": \"jcastro@gmail.com\",\r\n    \"phone\": \"3219876543\",\r\n    \"dateAdded\": \"2019-05-20\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:8080/api/clientes/create-one",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"clientes",
+						"create-one"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Cliente",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"sharedKey\": \"mfonseca\",\r\n    \"businessId\": \"Maria Fonseca\",\r\n    \"email\": \"mfonseca@gmail.com\",\r\n    \"phone\": \"3219870000\",\r\n    \"dateAdded\": \"2019-04-30\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:8080/api/clientes/update/43",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"clientes",
+						"update",
+						"43"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Cliente",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "localhost:8080/api/clientes/delete/87",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"clientes",
+						"delete",
+						"87"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

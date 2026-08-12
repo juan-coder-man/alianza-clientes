@@ -1,0 +1,119 @@
+.container {
+  width: 400px;
+  background-color: rgba(169, 201, 216);
+  border: 2px solid rgb(90, 90, 90);
+  border-radius: 10px;
+  padding: 15px;
+  margin: 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 5px;
+}
+
+.input-label {
+  display: flex;
+}
+
+span {
+  visibility: hidden;
+  display: none;
+  color: red;
+  font-size: 12px;
+  margin-left: 105px;
+  font-weight: bold;
+}
+
+p {
+  align-self: center;
+  color: rgb(104, 104, 104);
+  font-weight: bold;
+  text-align: center;
+  font-size: medium;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+label {
+  width: 100px;
+  min-width: 100px;
+  margin: 0;
+  align-self: center;
+  color: rgb(104, 104, 104);
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+input[type="date"] {
+  color: gray;
+}
+
+button {
+  width: 100px;
+  color: white;
+  padding: 10px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: rgb(129, 129, 129);
+}
+
+button:hover {
+  background-color: rgb(138, 138, 138);
+  transition: background-color 0.3s ease-in-out;
+}
+
+.submit {
+  background-color: rgb(37, 150, 190);
+}
+
+.submit:hover {
+  background-color: rgb(57, 160, 197);
+  transition: background-color 0.3s ease-in-out;
+}
+
+.container-btn {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 7px;
+}
+
+.modal-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  padding: 20px;
+  width: 80%;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  z-index: 998;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 997;
+}
+
+.swal2-container {
+  z-index: 999 !important;
+}
